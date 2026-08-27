@@ -9,6 +9,9 @@ import { Layout } from '@/components/Layout';
 import DashboardReady from '@/pages/DashboardReady';
 import PublicPagesAdmin from '@/pages/PublicPagesAdmin';
 // <custom:imports>
+const IntentEinsatzPlanenPage = lazy(() => import('@/pages/intents/EinsatzPlanenPage'));
+import { DashboardSkeleton } from '@/components/DashboardStates';
+const IntentEichprotokollErstellenPage = lazy(() => import('@/pages/intents/EichprotokollErstellenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -64,6 +67,8 @@ export default function App() {
                 <Route index element={<DashboardReady />} />
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 {/* <custom:routes> */}
+                <Route path="intents/einsatz-planen" element={<Suspense fallback={<DashboardSkeleton />}><IntentEinsatzPlanenPage /></Suspense>} />
+                <Route path="intents/eichprotokoll-erstellen" element={<Suspense fallback={<DashboardSkeleton />}><IntentEichprotokollErstellenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>

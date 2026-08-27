@@ -20,7 +20,13 @@ import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { tx } from '@/i18n';
 
-const STEPS: WizardStep[] = [
+function FieldError({ message }: { message: string | undefined }) {
+  if (!message) return null;
+  return <p className="text-sm text-destructive mt-1">{message}</p>;
+}
+
+export default function Terminwunsch() {
+  const STEPS: WizardStep[] = [
   { key: 'kontakt', label: tx('Kontaktdaten') },
   { key: 'einsatzort', label: tx('Einsatzort') },
   { key: 'waagen', label: tx('Waagen-Infos') },
@@ -28,12 +34,6 @@ const STEPS: WizardStep[] = [
   { key: 'pruefung', label: tx('Prüfung') },
 ];
 
-function FieldError({ message }: { message: string | undefined }) {
-  if (!message) return null;
-  return <p className="text-sm text-destructive mt-1">{message}</p>;
-}
-
-export default function Terminwunsch() {
   const [cfg, setCfg] = useState<PublicPagesConfig | null>(null);
   const [page, setPage] = useState<PublicPageConfig | null>(null);
   const [loading, setLoading] = useState(true);
@@ -95,7 +95,7 @@ export default function Terminwunsch() {
   });
 
   const submit = useJourneySubmit(
-    port ?? { door: 'public', list: async () => [], create: async () => { throw new Error('not ready'); }, ref: () => '' },
+    port ?? { door: 'public', list: async () => [], create: async () => { throw new Error(tx('not ready')); }, ref: () => '' },
     [{ key: 'terminwunsch', entity: 'terminwunsch', form: f, primary: true }],
     { draftKey: 'terminwunsch' },
   );
@@ -207,7 +207,7 @@ export default function Terminwunsch() {
                 </Label>
                 <Input
                   {...f.field('kunde_email')}
-                  placeholder="max@mustermann.de"
+                  placeholder={tx('max@mustermann.de')}
                   autoComplete="email"
                 />
                 <FieldError message={f.error('kunde_email')} />

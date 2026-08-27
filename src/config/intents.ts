@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconMapPin, IconClipboardCheck } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,8 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/einsatz-planen', label: { de: 'Einsatz planen', en: 'Plan deployment' }, icon: IconMapPin, description: 'Aus einem Terminwunsch einen Einsatz anlegen, Fahrzeug und Mitarbeiter zuordnen' },
+  { path: '/intents/eichprotokoll-erstellen', label: { de: 'Eichprotokoll', en: 'Calibration record' }, icon: IconClipboardCheck, description: 'Nach einem abgeschlossenen Einsatz ein Eichprotokoll anlegen und Ergebnis festhalten' },
   // </custom:intents>
 ];
 
@@ -52,4 +55,4 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;

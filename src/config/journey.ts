@@ -35,5 +35,6 @@ export interface OccupancyRule {
 
 export const OCCUPANCY: Partial<Record<EntityKey, OccupancyRule>> = {
   // <custom:occupancy>
+  einsatzplanung: { from: 'einsatz_start', to: 'einsatz_ende', resource: 'fahrzeug', statusField: 'status', freeKeys: ['abgesagt'] },
   // </custom:occupancy>
 };
