@@ -1,0 +1,10 @@
+{"debug":"Calling MCP tool: build_public_pages","timestamp":"2026-08-27T15:39:21.409Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_public_pages' completed successfully in 5ms","timestamp":"2026-08-27T15:39:21.414Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Calling MCP tool: build_intent_pages","timestamp":"2026-08-27T15:40:03.705Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' still running (30s elapsed)","timestamp":"2026-08-27T15:40:33.705Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' still running (60s elapsed)","timestamp":"2026-08-27T15:41:03.707Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' still running (90s elapsed)","timestamp":"2026-08-27T15:41:33.709Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' still running (120s elapsed)","timestamp":"2026-08-27T15:42:03.734Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' still running (150s elapsed)","timestamp":"2026-08-27T15:42:34.182Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' still running (180s elapsed)","timestamp":"2026-08-27T15:43:04.072Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}
+{"debug":"Tool 'build_intent_pages' completed successfully in 3m 14s","timestamp":"2026-08-27T15:43:18.191Z","sessionId":"2d4571f9-5276-45e7-a686-fe4eed5fbc64","cwd":"/home/user/app"}

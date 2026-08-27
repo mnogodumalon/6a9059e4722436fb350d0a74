@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "file": "src/pages/public/Terminwunsch.tsx",
+      "component": "Terminwunsch",
+      "slug": "terminwunsch",
+      "ok": true,
+      "blocked": false,
+      "error": null
+    }
+  ]
+}

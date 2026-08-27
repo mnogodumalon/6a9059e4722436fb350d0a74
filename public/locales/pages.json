@@ -1,0 +1,41 @@
+{
+  "pages": {
+    "en": {
+      "Abschließen": "Complete",
+      "Bestätigen": "Confirm",
+      "Diese Woche": "This Week",
+      "Einplanen": "Schedule",
+      "Einsatz": "Assignment",
+      "Einsatz abschließen": "Complete Assignment",
+      "Einsatz bestätigen": "Confirm Assignment",
+      "Einsatz einplanen": "Schedule Assignment",
+      "Einsatz planen": "Plan Assignment",
+      "Einsatz starten": "Start Assignment",
+      "Fahrzeuge heute": "Vehicles Today",
+      "Heute": "Today",
+      "Keine Einsätze diese Woche.": "No assignments this week.",
+      "Keine offenen Einsätze — alles im Plan.": "No open assignments — everything on track.",
+      "Keine offenen Terminanfragen.": "No open appointment requests.",
+      "Laufend": "In Progress",
+      "Mängel": "Defects",
+      "Neue Anfrage": "New Request",
+      "Offen": "Open",
+      "Starten": "Start",
+      "Terminanfragen": "Appointment Requests",
+      "Unbekannte Firma": "Unknown Company",
+      "hat einen Terminwunsch — noch nicht eingeplant.": "has an appointment request — not yet scheduled.",
+      "hat {0} Terminwünsche — noch nicht eingeplant.": "has {0} appointment requests — not yet scheduled.",
+      "{0} Einsatz aktuell in Durchführung": "{0} assignment currently in progress",
+      "{0} Einsatz heute geplant": "{0} assignment scheduled today",
+      "{0} Einsatz heute — {1}": "{0} assignment today — {1}",
+      "{0} Einsatz läuft gerade — {1}": "{0} assignment currently in progress — {1}",
+      "{0} unbearbeitete Terminanfragen — {1}": "{0} unprocessed appointment requests — {1}",
+      "{0} — Dauer angepasst": "{0} — duration adjusted",
+      "{0} — abgeschlossen": "{0} — completed",
+      "{0} — bestätigt": "{0} — confirmed",
+      "{0} — gestartet": "{0} — started",
+      "{0} — verschoben": "{0} — postponed"
+    }
+  },
+  "v": 1
+}

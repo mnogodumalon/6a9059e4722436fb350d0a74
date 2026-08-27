@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "Kundenverwaltung": {
+      "placeholders_set": 10,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Preisfelder oder berechnbare Beziehungen – nichts berechenbar"
+    },
+    "Mitarbeiterverwaltung": {
+      "placeholders_set": 9,
+      "defaults_keys": ["max_wochenstunden"],
+      "computed_keys": [],
+      "reason": "Stammdaten mit Wochenstunden-Kapazität (nicht berechenbar ohne Satz) – keine Arithmetik"
+    },
+    "Fahrzeugverwaltung": {
+      "placeholders_set": 11,
+      "defaults_keys": ["zulassungsdatum"],
+      "computed_keys": [],
+      "reason": "Fahrzeug-Verwaltung mit Wartungsterminen – reine Dokumentation, keine berechenbaren Aggregationen"
+    },
+    "Terminwunsch": {
+      "placeholders_set": 16,
+      "defaults_keys": ["wunschdatum", "alternativdatum", "anzahl_waagen"],
+      "computed_keys": [],
+      "reason": "Kundenanfrage für Eichtermin – zwei datetimeminute-Optionen, Anzahl Waagen; keine Preise, keine Dauer-Hinweis zwingend"
+    },
+    "Einsatzplanung": {
+      "placeholders_set": 16,
+      "defaults_keys": ["einsatz_start", "einsatz_ende", "status", "routen_position"],
+      "computed_keys": ["_einsatz_dauer_stunden"],
+      "reason": "Einsatz-Scheduling mit Datum-Paar (Start/Ende) – virtueller Dauer-Key für Übersicht berechnet Stunden aus dateDiff; keine Preise, daher keine Kosten-Aggregate"
+    },
+    "Eichprotokoll": {
+      "placeholders_set": 15,
+      "defaults_keys": ["eichdatum", "nennlast"],
+      "computed_keys": [],
+      "reason": "Eichungs-Dokumentation mit Audit-Trail – reine Protokollierung, keine berechenbaren Größen"
+    }
+  }
+}
